@@ -17,7 +17,7 @@ pip install -r requirements.txt
 ---
 
 ## Directory Structure
-
+```
 ├── gen_synthetic_data.py     # Structured CoT / MCTS rollout generation
 ├── gen_BoN_data.py           # Best-of-N data generation
 ├── sft.py                    # Supervised fine-tuning entry point
@@ -28,7 +28,7 @@ pip install -r requirements.txt
 │   ├── mcts_rollouts/
 │   └── BoN_rollouts/
 └── README.md
-
+```
 ---
 
 ## Data Generation
